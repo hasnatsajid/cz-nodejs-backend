@@ -1,0 +1,1 @@
+nohup node --env-file=.env dist/app.js > access.log 2> error.log &
